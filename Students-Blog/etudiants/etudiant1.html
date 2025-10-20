@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- FAVICON -->
+    <link rel="shortcut icon" href="">
+
+    <!-- REMIXICONS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+
+    <title>Etudiant 1</title>
+</head>
+
+<body>
+    <!-- NAV -->
+
+    <nav class="nav">
+        <ul class="nav_list">
+            <li>
+                <a href="#home" title="Home" class="nav_link active-link">
+                    <i class="ri-home-2-line"></i>
+                </a>
+            </li>
+
+            <li>
+                <a href="#projects" title="Projects" class="nav_link">
+                    <i class="ri-folder-line"></i>
+                </a>
+            </li>
+
+            <li>
+                <a href="#services" title="Services" class="nav_link">
+                    <i class="ri-file-edit-line"></i>
+                </a>
+            </li>
+
+            <li>
+                <a href="#cursus" title="Cursus" class="nav_link">
+                    <i class="ri-honour-line"></i>
+                </a>
+            </li>
+
+            <li>
+                <a href="#contact" title="Contact" class="nav_link">
+                    <i class="ri-send-plane-line"></i>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- CHANGEUR DE THÈME -->
+    <div class="theme-switcher">
+        <div class="sombre-clair item">
+            <i class="fas fa-moon"></i>
+        </div>
+
+        <div class="couleur-icon item">
+            <i class="ri-palette-line"></i>
+            <div class="color-box">
+                <h3>Changeur de Couleur</h3>
+                <div class="changeur-couleurs">
+                    <button class="btn bleu" data-hue="220" data-color="#4070f4" data-secondary="#0b3cc1"></button>
+                    <button class="btn orange" data-hue="30" data-color="#f79f1f" data-secondary="#dd8808"></button>
+                    <button class="btn violet active" data-hue="265" data-color="#8e44ad"
+                        data-secondary="#783993"></button>
+                    <button class="btn vert" data-hue="150" data-color="#3a9943" data-secondary="#2a6f31"></button>
+                </div>
+            </div>
+        </div>
+
+        <a href="../index.html" class="accueil item">
+            <i class="ri-home-2-line"></i>
+        </a>
+    </div>
+
+
+    <!-- MAIN -->
+    <main class="main">
+        <!-- HOME -->
+        <section class="home section" id="home">
+            <div class="home_container container grid">
+                <!-- PROFIL -->
+                <div class="profil">
+                    <img src="../assets/images/etd1/img1.png" alt="image" class="profil_img">
+
+                    <div class="profil_data">
+                        <h1 class="profil_name">ZONGO <br> Mouna</h1>
+
+                        <div class="profil_buttons">
+                            <a href="#projects" class="button">Projets</a>
+                            <a href="#services" class="button button_black">Services</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- INFO -->
+                <div class="info">
+                    <div class="info_data">
+                        <div class="info_circle"></div>
+                        <h1 class="info_name">ZONGO Mouna</h1>
+                    </div>
+
+                    <div class="info_image">
+                        <img src="../assets/images/etd1/img2.png" alt="image" class="info_img">
+                    </div>
+
+                    <p class="info_description">
+                        Passionnée par le développement logiciel et les technologies innovantes.
+                        Toujours à la recherche des meilleures pratiques en matière de programmation pour développer des
+                        solutions qui répondent aux besoins des utilisateurs dans un environnement numérique en
+                        constante évolution.
+                    </p>
+
+                    <a href="../assets/CV/CV.pdf" download target="_blank" class="button button_black">MON CV</a>
+                </div>
+
+                <!-- ABOUT -->
+                <div class="about">
+                    <h3 class="about_name">
+                        ZONGO Mouna - <b>Étudiante en Génie Logiciel</b>
+                    </h3>
+
+                    <p class="about_description">
+                        Étudiante en génie logiciel spécialisée en développement web et applications mobiles, je conçois
+                        des solutions numériques innovantes pour répondre aux défis du monde connecté.
+                    </p>
+
+                    <div class="about_social">
+                        <a href="https://www.linkedin.com" target="_blank" class="about_link">
+                            <i class="ri-linkedin-box-line"></i>
+                        </a>
+
+                        <a href="https://www.github.com" target="_blank" class="about_link">
+                            <i class="ri-github-line"></i>
+                        </a>
+
+                        <a href="https://www.facebook.com" target="_blank" class="about_link">
+                            <i class="ri-facebook-line"></i>
+                        </a>
+                    </div>
+
+                    <div class="about_image">
+                        <img src="../assets/images/etd1/img2.png" alt="image" class="about_img">
+                    </div>
+
+                    <p class="about_note">
+                        Envoyez-moi un email.
+                    </p>
+
+                    <a href="#contact" class="button">Contactez moi</a>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="projects section" id="projects">
+            <h2 class="section_title">PROJETS RECENTS</h2>
+
+            <div class="projects_container container grid">
+                <article class="projects_card">
+                    <a href="#" target="_blank" class="projects_image">
+                        <img src="../assets/images/etd1/img3.png" alt="image" class="projects_img">
+                    </a>
+
+                    <div class="projects_data">
+                        <h3 class="projects_name">Application de Gestion de Tâches Collaboratives</h3>
+                        <p class="projects_description">
+                            Conception d'une application web responsive permettant la gestion de projets en équipe, avec
+                            fonctionnalités de suivi en temps réel, assignation de tâches et tableaux de bord
+                            analytiques, améliorant la productivité des équipes de 28%.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="projects_card">
+                    <a href="#" target="_blank" class="projects_image">
+                        <img src="../assets/images/etd1/img4.png" alt="image" class="projects_img">
+                    </a>
+
+                    <div class="projects_data">
+                        <h3 class="projects_name">Plateforme E-learning Intelligente</h3>
+                        <p class="projects_description">
+                            Développement d'une plateforme d'apprentissage en ligne intégrant des algorithmes d'IA pour
+                            personnaliser les parcours d'apprentissage, augmentant les taux de complétion des cours de
+                            45% et améliorant les résultats des apprenants.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="projects_card">
+                    <a href="#" target="_blank" class="projects_image">
+                        <img src="../assets/images/etd1/img5.png" alt="image" class="projects_img">
+                    </a>
+
+                    <div class="projects_data">
+                        <h3 class="projects_name">Système de Santé Connectée</h3>
+                        <p class="projects_description">
+                            Élaboration d'une application mobile pour le suivi de santé personnalisé, intégrant la
+                            collecte de données via objets connectés, l'analyse prédictive et le partage sécurisé avec
+                            les professionnels de santé, réduisant les consultations inutiles de 32%.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- SERVICES -->
+        <section class="services section" id="services">
+            <h2 class="section_title">LES SERVICES QUE J'OFFRE</h2>
+
+            <div class="services_container container grid">
+                <article class="services_card">
+                    <div class="services_icon">
+                        <div class="services_circle"></div>
+                        <i class="ri-code-line"></i>
+                    </div>
+
+                    <h3 class="services_name">Développement Web</h3>
+                    <p class="services_description">
+                        Création de sites web et d'applications web adaptés à vos besoins spécifiques.
+                        J'analyse vos objectifs et votre public cible pour concevoir des interfaces intuitives,
+                        performantes et sécurisées. Mes solutions intègrent les dernières technologies (React, Node.js,
+                        Vue.js)
+                        et respectent les meilleures pratiques en matière d'expérience utilisateur et de référencement.
+                    </p>
+                </article>
+
+                <article class="services_card">
+                    <div class="services_icon">
+                        <div class="services_circle"></div>
+                        <i class="ri-smartphone-line"></i>
+                    </div>
+
+                    <h3 class="services_name">Applications Mobiles</h3>
+                    <p class="services_description">
+                        Conception et développement d'applications mobiles natives et cross-platform pour iOS et
+                        Android.
+                        Je développe des applications performantes, intuitives et évolutives qui répondent aux attentes
+                        de vos utilisateurs.
+                        Mes solutions sont optimisées pour la rapidité, la stabilité et l'expérience utilisateur, avec
+                        une attention
+                        particulière portée à la consommation de ressources et à la compatibilité entre appareils.
+                    </p>
+                </article>
+
+                <article class="services_card">
+                    <div class="services_icon">
+                        <div class="services_circle"></div>
+                        <i class="ri-database-2-line"></i>
+                    </div>
+
+                    <h3 class="services_name">Architecture Logicielle</h3>
+                    <p class="services_description">
+                        Analyse et conception d'architectures logicielles robustes et évolutives pour vos projets.
+                        J'identifie les besoins techniques et fonctionnels pour élaborer des structures adaptées
+                        à vos objectifs à court et long terme. Mon approche intègre les principes SOLID, les
+                        microservices,
+                        le cloud-native et les meilleures pratiques DevOps pour garantir des systèmes maintenables,
+                        scalables et résilients face aux évolutions futures.
+                    </p>
+                </article>
+            </div>
+
+        </section>
+
+        <!-- CURSUS -->
+        <section class="cursus section" id="cursus">
+            <h2 class="section_title">CURSUS</h2>
+
+            <div class="cursus_container container grid">
+                <article class="cursus_card">
+                    <h2 class="cursus_company">PRIMAIRE</h2>
+
+                    <div class="cursus_data">
+                        <h3 class="cursus_profession">École Primaire Publique Kossodo A</h3>
+                        <span class="cursus_date">2008-2014</span>
+                        <p class="cursus_description">
+                            Initiation aux bases de l’informatique et découverte des outils numériques à travers des
+                            séances éducatives.
+                            Participation aux activités du club scientifique de l'école, renforçant l'intérêt pour la
+                            logique et la résolution de problèmes.
+                            Lauréat du concours régional de mathématiques en classe de CM2.
+                            Développement d’une curiosité pour les nouvelles technologies, ouvrant la voie vers un
+                            parcours orienté vers l’ingénierie informatique.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="cursus_card">
+                    <h2 class="cursus_company">SECONDAIRE</h2>
+
+                    <div class="cursus_data">
+                        <h3 class="cursus_profession">Lycée Scientifique de Ouagadougou</h3>
+                        <span class="cursus_date">2014-2021</span>
+                        <p class="cursus_description">
+                            Obtention du Baccalauréat Scientifique Série D avec mention Bien.
+                            Participation au club informatique du lycée, où j’ai appris les bases du développement web
+                            et des algorithmes.
+                            Projet de fin de cycle : conception d’une plateforme éducative en ligne pour aider les
+                            élèves à réviser les matières scientifiques.
+                            Participation au hackathon national des jeunes développeurs, avec un projet d’application
+                            mobile pour la gestion des files d’attente dans les centres de santé.
+                            Stage d’observation dans une entreprise locale de services numériques, renforçant mon
+                            intérêt pour le développement d’applications.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="cursus_card">
+                    <h2 class="cursus_company">SUPERIEUR</h2>
+
+                    <div class="cursus_data">
+                        <h3 class="cursus_profession">Université Joseph Ki-Zerbo – Filière Informatique</h3>
+                        <span class="cursus_date">2021-Présent</span>
+                        <p class="cursus_description">
+                            Formation en génie logiciel et cybersécurité, avec un focus sur les technologies émergentes.
+                            Stage de six mois chez FasoTech Solutions, où j’ai participé au développement d’un logiciel
+                            de gestion des stocks pour les PME locales.
+                            Réalisation d’un projet académique majeur : développement d’un système de gestion des
+                            inscriptions pour les établissements scolaires burkinabè.
+                            Participation à un concours de programmation organisé par l'ANPTIC, où notre équipe a obtenu
+                            la deuxième place.
+                            Obtention de certifications en développement web (HTML, CSS, JavaScript) et en sécurité
+                            informatique.
+                        </p>
+                    </div>
+                </article>
+            </div>
+
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact section" id="contact">
+            <h2 class="section_title">CONTACTEZ MOI</h2>
+
+            <div class="contact_container container grid">
+                <form action="" class="contact_form grid" id="contact-form">
+                    <div class="contact_group grid">
+                        <input type="text" name="nom_utilisateur" placeholder="Nom" required class="contact_input">
+                        <input type="text" name="prenom_utilisateur" placeholder="Prenom" required
+                            class="contact_input">
+                        <input type="email" name="email_utilisateur" placeholder="Email" required class="contact_input">
+                    </div>
+
+                    <textarea name="message_utilisateur" placeholder="Message"
+                        class="contact_input contact_area"></textarea>
+
+                    <button type="submit" class="button contact_button">Envoyer</button>
+
+                    <p class="contact_message" id="contact-message"></p>
+                </form>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer_container container grid">
+            <div class="footer_content grid">
+                <a href="#" class="footer_logo">Students-Blog</a>
+
+                <ul class="footer_links">
+                    <li>
+                        <a href="#home" class="footer_link">Accueil</a>
+                    </li>
+
+                    <li>
+                        <a href="#projects" class="footer_link">Projets</a>
+                    </li>
+
+                    <li>
+                        <a href="#services" class="footer_link">Services</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="footer_social">
+                <a href="https://www.facebook.com/" target="_blank" class="footer_social-link">
+                    <i class="ri-facebook-circle-line"></i>
+                </a>
+
+                <a href="https://www.instagram.com/" target="_blank" class="footer_social-link">
+                    <i class="ri-instagram-line"></i>
+                </a>
+
+                <a href="https://www.twitter.com/" target="_blank" class="footer_social-link">
+                    <i class="ri-twitter-x-line"></i>
+                </a>
+            </div>
+        </div>
+
+        <span class="footer_copy">
+            &#169; Tous droits réservés par Yawothi
+        </span>
+    </footer>
+
+    <!-- SCROLL UP -->
+    <a href="#" class="scrollup" id="scroll-up">
+        <i class="ri-arrow-up-line"></i>
+    </a>
+
+
+    <!-- SCROLLREVEAL -->
+    <script src="../assets/js/scrollreveal.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <!-- EMAIL JS -->
+    <script src="../assets/js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- FAVICON -->
+    <link rel="shortcut icon" href="">
+
+    <!-- REMIXICONS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+
+    <title>Etudiant 3</title>
+</head>
+
+<body>
+    <!-- NAV -->
+
+    <nav class="nav">
+        <ul class="nav_list">
+            <li>
+                <a href="#home" title="Home" class="nav_link active-link">
+                    <i class="ri-home-2-line"></i>
+                </a>
+            </li>
+
+            <li>
+                <a href="#projects" title="Projects" class="nav_link">
+                    <i class="ri-folder-line"></i>
+                </a>
+            </li>
+
+            <li>
+                <a href="#services" title="Services" class="nav_link">
+                    <i class="ri-file-edit-line"></i>
+                </a>
+            </li>
+
+            <li>
+                <a href="#cursus" title="Cursus" class="nav_link">
+                    <i class="ri-honour-line"></i>
+                </a>
+            </li>
+
+            <li>
+                <a href="#contact" title="Contact" class="nav_link">
+                    <i class="ri-send-plane-line"></i>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- CHANGEUR DE THÈME -->
+    <div class="theme-switcher">
+        <div class="sombre-clair item">
+            <i class="fas fa-moon"></i>
+        </div>
+
+        <div class="couleur-icon item">
+            <i class="ri-palette-line"></i>
+            <div class="color-box">
+                <h3>Changeur de Couleur</h3>
+                <div class="changeur-couleurs">
+                    <button class="btn bleu" data-hue="220" data-color="#4070f4" data-secondary="#0b3cc1"></button>
+                    <button class="btn orange" data-hue="30" data-color="#f79f1f" data-secondary="#dd8808"></button>
+                    <button class="btn violet active" data-hue="265" data-color="#8e44ad"
+                        data-secondary="#783993"></button>
+                    <button class="btn vert" data-hue="150" data-color="#3a9943" data-secondary="#2a6f31"></button>
+                </div>
+            </div>
+        </div>
+
+        <a href="../index.html" class="accueil item">
+            <i class="ri-home-2-line"></i>
+        </a>
+    </div>
+
+
+    <!-- MAIN -->
+    <main class="main">
+        <!-- HOME -->
+        <section class="home section" id="home">
+            <div class="home_container container grid">
+                <!-- PROFIL -->
+                <div class="profil">
+                    <img src="../assets/images/etd3/img1.png" alt="image" class="profil_img">
+
+                    <div class="profil_data">
+                        <h1 class="profil_name">TRAORE <br> Hamdia</h1>
+
+                        <div class="profil_buttons">
+                            <a href="#projects" class="button">Projets</a>
+                            <a href="#services" class="button button_black">Services</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- INFO -->
+                <div class="info">
+                    <div class="info_data">
+                        <div class="info_circle"></div>
+                        <h1 class="info_name">TRAORE Hamdia</h1>
+                    </div>
+
+                    <div class="info_image">
+                        <img src="../assets/images/etd3/img2.png" alt="image" class="info_img">
+                    </div>
+
+                    <p class="info_description">
+                        Passionnée par la recherche pharmaceutique et le développement de solutions thérapeutiques
+                        innovantes.
+                        Toujours à l'affût des dernières avancées scientifiques pour contribuer à l'amélioration des
+                        soins de santé et du bien-être des patients.
+                    </p>
+
+                    <a href="../assets/CV/CV.pdf" download target="_blank" class="button button_black">MON CV</a>
+                </div>
+
+                <!-- ABOUT -->
+                <div class="about">
+                    <h3 class="about_name">
+                        TRAORE Hamdia - <b>Étudiante en Pharmacie</b>
+                    </h3>
+
+                    <p class="about_description">
+                        ÉÉtudiante en pharmacie spécialisée en pharmacologie clinique, je me concentre sur les thérapies
+                        innovantes et la recherche pharmaceutique pour améliorer les soins de santé.
+                    </p>
+
+                    <div class="about_social">
+                        <a href="https://www.linkedin.com" target="_blank" class="about_link">
+                            <i class="ri-linkedin-box-line"></i>
+                        </a>
+
+                        <a href="https://www.github.com" target="_blank" class="about_link">
+                            <i class="ri-github-line"></i>
+                        </a>
+
+                        <a href="https://www.facebook.com" target="_blank" class="about_link">
+                            <i class="ri-facebook-line"></i>
+                        </a>
+                    </div>
+
+                    <div class="about_image">
+                        <img src="../assets/images/etd3/img2.png" alt="image" class="about_img">
+                    </div>
+
+                    <p class="about_note">
+                        Envoyez-moi un email.
+                    </p>
+
+                    <a href="#contact" class="button">Contactez moi</a>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="projects section" id="projects">
+            <h2 class="section_title">PROJETS RECENTS</h2>
+
+            <div class="projects_container container grid">
+                <article class="projects_card">
+                    <a href="#" target="_blank" class="projects_image">
+                        <img src="../assets/images/etd3/img3.png" alt="image" class="projects_img">
+                    </a>
+
+                    <div class="projects_data">
+                        <h3 class="projects_name">Étude sur l'Observance Thérapeutique</h3>
+                        <p class="projects_description">
+                            Réalisation d'une étude clinique sur les facteurs influençant l'observance des traitements
+                            chroniques, identifiant les barrières principales et proposant des solutions ayant amélioré
+                            le taux d'adhésion (+27%) chez les patients suivis.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="projects_card">
+                    <a href="#" target="_blank" class="projects_image">
+                        <img src="../assets/images/etd3/img4.png" alt="image" class="projects_img">
+                    </a>
+
+                    <div class="projects_data">
+                        <h3 class="projects_name">Application Mobile de Suivi Thérapeutique</h3>
+                        <p class="projects_description">
+                            Participation au développement d'une application mobile pour le suivi des traitements,
+                            intégrant rappels personnalisés et conseils pharmacologiques, réduisant de 32% les oublis de
+                            prise médicamenteuse.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="projects_card">
+                    <a href="#" target="_blank" class="projects_image">
+                        <img src="../assets/images/etd3/img5.png" alt="image" class="projects_img">
+                    </a>
+
+                    <div class="projects_data">
+                        <h3 class="projects_name">Recherche sur les Plantes Médicinales</h3>
+                        <p class="projects_description">
+                            Étude de l'efficacité d'extraits de plantes médicinales locales dans le traitement de
+                            pathologies courantes, identifiant trois composés actifs prometteurs avec une efficacité
+                            comparable à certains médicaments synthétiques.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- SERVICES -->
+        <section class="services section" id="services">
+            <h2 class="section_title">LES SERVICES QUE J'OFFRE</h2>
+
+            <div class="services_container container grid">
+                <article class="services_card">
+                    <div class="services_icon">
+                        <div class="services_circle"></div>
+                        <i class="ri-medicine-bottle-line"></i>
+                    </div>
+
+                    <h3 class="services_name">Conseil Pharmaceutique</h3>
+                    <p class="services_description">
+                        Accompagnement personnalisé dans la gestion de vos traitements et conseils adaptés à votre
+                        situation médicale.
+                        Je vous aide à comprendre vos médicaments, leurs effets, interactions potentielles et
+                        optimisation de leur prise.
+                        Mon objectif est de vous rendre acteur de votre santé en vous fournissant toutes les
+                        informations nécessaires
+                        pour suivre votre traitement dans les meilleures conditions.
+                    </p>
+                </article>
+
+                <article class="services_card">
+                    <div class="services_icon">
+                        <div class="services_circle"></div>
+                        <i class="ri-leaf-line"></i>
+                    </div>
+
+                    <h3 class="services_name">Phytothérapie</h3>
+                    <p class="services_description">
+                        Élaboration de solutions à base de plantes médicinales adaptées à vos besoins spécifiques.
+                        Je vous propose des conseils personnalisés en phytothérapie, intégrant les connaissances
+                        traditionnelles
+                        et les dernières avancées scientifiques. Chaque recommandation est formulée en tenant compte de
+                        vos antécédents,
+                        traitements en cours et objectifs thérapeutiques pour une approche complémentaire sûre et
+                        efficace.
+                    </p>
+                </article>
+
+                <article class="services_card">
+                    <div class="services_icon">
+                        <div class="services_circle"></div>
+                        <i class="ri-test-tube-line"></i>
+                    </div>
+
+                    <h3 class="services_name">Recherche Clinique</h3>
+                    <p class="services_description">
+                        Participation à des projets de recherche clinique et études scientifiques dans le domaine
+                        pharmaceutique.
+                        Je m'implique dans la conception de protocoles d'étude, la collecte et l'analyse de données, et
+                        la rédaction
+                        de rapports scientifiques. Mon approche combine rigueur méthodologique et perspective clinique
+                        pour contribuer
+                        au développement de nouvelles solutions thérapeutiques et à l'amélioration des pratiques
+                        pharmaceutiques.
+                    </p>
+                </article>
+            </div>
+
+        </section>
+
+        <!-- CURSUS -->
+        <section class="cursus section" id="cursus">
+            <h2 class="section_title">CURSUS</h2>
+
+            <div class="cursus_container container grid">
+                <article class="cursus_card">
+                    <h2 class="cursus_company">ÉCOLE PRIMAIRE</h2>
+
+                    <div class="cursus_data">
+                        <h3 class="cursus_profession">École Primaire Publique Koutian de Léo</h3>
+                        <span class="cursus_date">2008-2014</span>
+                        <p class="cursus_description">
+                            Découverte des sciences à travers des activités ludiques et expérimentales en classe.
+                            Participation au club environnemental, avec des actions de sensibilisation sur la protection
+                            de la nature.
+                            Réalisation d’un projet sur les plantes médicinales locales qui a remporté un prix dans un
+                            concours scolaire.
+                            Développement d’une passion pour les sciences naturelles qui m’a motivé(e) à poursuivre dans
+                            ce domaine.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="cursus_card">
+                    <h2 class="cursus_company">COLLÈGE & LYCÉE</h2>
+
+                    <div class="cursus_data">
+                        <h3 class="cursus_profession">Lycée Scientifique de Koudougou</h3>
+                        <span class="cursus_date">2014-2021</span>
+                        <p class="cursus_description">
+                            Obtention du BEPC en 2018.
+                            Obtention du Baccalauréat scientifique (Série D) en 2021 avec mention Très Bien.
+                            Participation au club de chimie, approfondissant mes connaissances en chimie organique et
+                            analytique.
+                            Réalisation d’un projet de recherche sur l’extraction des principes actifs des plantes
+                            médicinales locales, présenté lors des Olympiades Nationales de Chimie.
+                            Développement d’un fort intérêt pour la pharmacologie et la recherche médicale, consolidant
+                            mon choix d’orientation vers les études pharmaceutiques.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="cursus_card">
+                    <h2 class="cursus_company">SUPÉRIEUR</h2>
+
+                    <div class="cursus_data">
+                        <h3 class="cursus_profession">Université Joseph Ki-Zerbo - Faculté de Pharmacie</h3>
+                        <span class="cursus_date">2021-Présent</span>
+                        <p class="cursus_description">
+                            Études en pharmacie avec une spécialisation en pharmacologie clinique et phytothérapie.
+                            Stage de six mois au CHU de Tengandogo, où j’ai participé à une recherche sur l’optimisation
+                            des traitements pour patients polypathologiques.
+                            Implication dans l’association étudiante de promotion de la santé, avec l’organisation de
+                            campagnes de sensibilisation sur le bon usage des médicaments.
+                            Participation à un programme de recherche sur les interactions médicamenteuses et obtention
+                            d’une certification en bonnes pratiques cliniques.
+                        </p>
+                    </div>
+                </article>
+            </div>
+
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact section" id="contact">
+            <h2 class="section_title">CONTACTEZ MOI</h2>
+
+            <div class="contact_container container grid">
+                <form action="" class="contact_form grid" id="contact-form">
+                    <div class="contact_group grid">
+                        <input type="text" name="nom_utilisateur" placeholder="Nom" required class="contact_input">
+                        <input type="text" name="prenom_utilisateur" placeholder="Prenom" required
+                            class="contact_input">
+                        <input type="email" name="email_utilisateur" placeholder="Email" required class="contact_input">
+                    </div>
+
+                    <textarea name="message_utilisateur" placeholder="Message"
+                        class="contact_input contact_area"></textarea>
+
+                    <button type="submit" class="button contact_button">Envoyer</button>
+
+                    <p class="contact_message" id="contact-message"></p>
+                </form>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer_container container grid">
+            <div class="footer_content grid">
+                <a href="#" class="footer_logo">Students-Blog</a>
+
+                <ul class="footer_links">
+                    <li>
+                        <a href="#home" class="footer_link">Accueil</a>
+                    </li>
+
+                    <li>
+                        <a href="#projects" class="footer_link">Projets</a>
+                    </li>
+
+                    <li>
+                        <a href="#services" class="footer_link">Services</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="footer_social">
+                <a href="https://www.facebook.com/" target="_blank" class="footer_social-link">
+                    <i class="ri-facebook-circle-line"></i>
+                </a>
+
+                <a href="https://www.instagram.com/" target="_blank" class="footer_social-link">
+                    <i class="ri-instagram-line"></i>
+                </a>
+
+                <a href="https://www.twitter.com/" target="_blank" class="footer_social-link">
+                    <i class="ri-twitter-x-line"></i>
+                </a>
+            </div>
+        </div>
+
+        <span class="footer_copy">
+            &#169; Tous droits réservés par Yawothi
+        </span>
+    </footer>
+
+    <!-- SCROLL UP -->
+    <a href="#" class="scrollup" id="scroll-up">
+        <i class="ri-arrow-up-line"></i>
+    </a>
+
+
+    <!-- SCROLLREVEAL -->
+    <script src="../assets/js/scrollreveal.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <!-- EMAIL JS -->
+    <script src="../assets/js/script.js"></script>
+</body>
+
+</html>

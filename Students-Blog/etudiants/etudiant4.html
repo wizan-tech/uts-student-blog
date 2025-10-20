@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- FAVICON -->
+    <link rel="shortcut icon" href="">
+
+    <!-- REMIXICONS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+
+    <title>Etudiant 1</title>
+</head>
+
+<body>
+    <!-- NAV -->
+
+    <nav class="nav">
+        <ul class="nav_list">
+            <li>
+                <a href="#home" title="Home" class="nav_link active-link">
+                    <i class="ri-home-2-line"></i>
+                </a>
+            </li>
+
+            <li>
+                <a href="#projects" title="Projects" class="nav_link">
+                    <i class="ri-folder-line"></i>
+                </a>
+            </li>
+
+            <li>
+                <a href="#services" title="Services" class="nav_link">
+                    <i class="ri-file-edit-line"></i>
+                </a>
+            </li>
+
+            <li>
+                <a href="#cursus" title="Cursus" class="nav_link">
+                    <i class="ri-honour-line"></i>
+                </a>
+            </li>
+
+            <li>
+                <a href="#contact" title="Contact" class="nav_link">
+                    <i class="ri-send-plane-line"></i>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- CHANGEUR DE THÈME -->
+    <div class="theme-switcher">
+        <div class="sombre-clair item">
+            <i class="fas fa-moon"></i>
+        </div>
+
+        <div class="couleur-icon item">
+            <i class="ri-palette-line"></i>
+            <div class="color-box">
+                <h3>Changeur de Couleur</h3>
+                <div class="changeur-couleurs">
+                    <button class="btn bleu" data-hue="220" data-color="#4070f4" data-secondary="#0b3cc1"></button>
+                    <button class="btn orange" data-hue="30" data-color="#f79f1f" data-secondary="#dd8808"></button>
+                    <button class="btn violet active" data-hue="265" data-color="#8e44ad"
+                        data-secondary="#783993"></button>
+                    <button class="btn vert" data-hue="150" data-color="#3a9943" data-secondary="#2a6f31"></button>
+                </div>
+            </div>
+        </div>
+
+        <a href="../index.html" class="accueil item">
+            <i class="ri-home-2-line"></i>
+        </a>
+    </div>
+
+
+    <!-- MAIN -->
+    <main class="main">
+        <!-- HOME -->
+        <section class="home section" id="home">
+            <div class="home_container container grid">
+                <!-- PROFIL -->
+                <div class="profil">
+                    <img src="../assets/images/etd4/img1.png" alt="image" class="profil_img">
+
+                    <div class="profil_data">
+                        <h1 class="profil_name">KABORE <br> Wilfried</h1>
+
+                        <div class="profil_buttons">
+                            <a href="#projects" class="button">Projets</a>
+                            <a href="#services" class="button button_black">Services</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- INFO -->
+                <div class="info">
+                    <div class="info_data">
+                        <div class="info_circle"></div>
+                        <h1 class="info_name">KABORE Wilfried</h1>
+                    </div>
+
+                    <div class="info_image">
+                        <img src="../assets/images/etd4/img2.png" alt="image" class="info_img">
+                    </div>
+
+                    <p class="info_description">
+                        Passionné par la conception structurelle et le développement de projets d'infrastructure
+                        durables.
+                        Toujours à l'affût des dernières innovations en matière de matériaux et techniques de
+                        construction pour créer des solutions architecturales qui allient esthétique, fonctionnalité et
+                        respect de l'environnement.
+                    </p>
+
+                    <a href="../assets/CV/CV.pdf" download target="_blank" class="button button_black">MON CV</a>
+                </div>
+
+                <!-- ABOUT -->
+                <div class="about">
+                    <h3 class="about_name">
+                        KABORE Wilfried - <b>Étudiant en Génie Civil</b>
+                    </h3>
+
+                    <p class="about_description">
+                        Étudiant en génie civil spécialisé dans la conception structurelle et l'analyse de durabilité
+                        des bâtiments. Alliant créativité technique et rigueur analytique, je développe des solutions
+                        innovantes pour relever les défis de la construction moderne.
+                    </p>
+
+                    <div class="about_social">
+                        <a href="https://www.linkedin.com" target="_blank" class="about_link">
+                            <i class="ri-linkedin-box-line"></i>
+                        </a>
+
+                        <a href="https://www.github.com" target="_blank" class="about_link">
+                            <i class="ri-github-line"></i>
+                        </a>
+
+                        <a href="https://www.facebook.com" target="_blank" class="about_link">
+                            <i class="ri-facebook-line"></i>
+                        </a>
+                    </div>
+
+                    <div class="about_image">
+                        <img src="../assets/images/etd4/img2.png" alt="image" class="about_img">
+                    </div>
+
+                    <p class="about_note">
+                        Envoyez-moi un email.
+                    </p>
+
+                    <a href="#contact" class="button">Contactez moi</a>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="projects section" id="projects">
+            <h2 class="section_title">PROJETS RECENTS</h2>
+
+            <div class="projects_container container grid">
+                <article class="projects_card">
+                    <a href="#" target="_blank" class="projects_image">
+                        <img src="../assets/images/etd4/img3.png" alt="image" class="projects_img">
+                    </a>
+
+                    <div class="projects_data">
+                        <h3 class="projects_name">Conception d'un Pont Écologique</h3>
+                        <p class="projects_description">
+                            Élaboration d'un projet de pont piétonnier utilisant des matériaux composites recyclés,
+                            réduisant l'empreinte carbone de 35% par rapport aux méthodes traditionnelles tout en
+                            garantissant une durabilité supérieure de 20 ans.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="projects_card">
+                    <a href="#" target="_blank" class="projects_image">
+                        <img src="../assets/images/etd4/img4.png" alt="image" class="projects_img">
+                    </a>
+
+                    <div class="projects_data">
+                        <h3 class="projects_name">Système de Gestion de Chantier</h3>
+                        <p class="projects_description">
+                            Développement d'une application mobile pour optimiser la gestion des ressources sur les
+                            chantiers, réduisant les délais de construction de 15% et les coûts de matériaux de 22% lors
+                            du projet pilote.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="projects_card">
+                    <a href="#" target="_blank" class="projects_image">
+                        <img src="../assets/images/etd4/img5.png" alt="image" class="projects_img">
+                    </a>
+
+                    <div class="projects_data">
+                        <h3 class="projects_name">Habitat Écologique Modulaire</h3>
+                        <p class="projects_description">
+                            Conception d'un prototype d'habitat modulaire à faible impact environnemental, autonome en
+                            énergie et adaptable aux différents climats. Le projet a été finaliste au concours national
+                            d'innovation en construction durable.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- SERVICES -->
+        <section class="services section" id="services">
+            <h2 class="section_title">LES SERVICES QUE J'OFFRE</h2>
+
+            <div class="services_container container grid">
+                <article class="services_card">
+                    <div class="services_icon">
+                        <div class="services_circle"></div>
+                        <i class="ri-building-line"></i>
+                    </div>
+
+                    <h3 class="services_name">Conception Structurelle</h3>
+                    <p class="services_description">
+                        Élaboration de plans structurels pour bâtiments résidentiels et commerciaux, avec une expertise
+                        particulière dans les structures antisismiques et à haute efficacité énergétique.
+                        J'utilise les derniers logiciels de modélisation (ETABS, SAP2000, REVIT Structure) pour
+                        développer des solutions précises et optimisées.
+                        Mes conceptions respectent les normes internationales de construction tout en intégrant des
+                        approches innovantes pour maximiser la durabilité et la sécurité.
+                    </p>
+                </article>
+
+                <article class="services_card">
+                    <div class="services_icon">
+                        <div class="services_circle"></div>
+                        <i class="ri-earth-line"></i>
+                    </div>
+
+                    <h3 class="services_name">Analyse Environnementale</h3>
+                    <p class="services_description">
+                        Évaluation de l'impact environnemental des projets de construction et proposition de solutions
+                        pour minimiser l'empreinte écologique.
+                        Je réalise des analyses du cycle de vie des matériaux et structures, identifiant les
+                        opportunités de réduction des émissions de carbone
+                        et d'amélioration de l'efficacité énergétique. Chaque analyse est accompagnée de recommandations
+                        concrètes et chiffrées,
+                        adaptées aux contraintes spécifiques du projet et aux objectifs de développement durable.
+                    </p>
+                </article>
+
+                <article class="services_card">
+                    <div class="services_icon">
+                        <div class="services_circle"></div>
+                        <i class="ri-ruler-2-line"></i>
+                    </div>
+
+                    <h3 class="services_name">Modélisation BIM</h3>
+                    <p class="services_description">
+                        Création de modèles numériques intégrés permettant une visualisation complète et une gestion
+                        optimisée des projets de construction.
+                        J'utilise les technologies Building Information Modeling (BIM) pour faciliter la collaboration
+                        entre les différents intervenants,
+                        détecter les conflits potentiels avant la phase de construction et optimiser la planification et
+                        l'exécution des travaux.
+                        Mon approche BIM permet de réduire les coûts imprévus et d'améliorer la qualité globale des
+                        projets.
+                    </p>
+                </article>
+            </div>
+
+        </section>
+
+        <!-- CURSUS -->
+        <section class="cursus section" id="cursus">
+            <h2 class="section_title">CURSUS</h2>
+
+            <div class="cursus_container container grid">
+                <article class="cursus_card">
+                    <h2 class="cursus_company">ÉCOLE PRIMAIRE</h2>
+
+                    <div class="cursus_data">
+                        <h3 class="cursus_profession">École Primaire de Ouaga 2000</h3>
+                        <span class="cursus_date">2008-2014</span>
+                        <p class="cursus_description">
+                            Premiers pas dans le monde de la construction avec une fascination pour les bâtiments et les
+                            infrastructures locales.
+                            Participation enthousiaste aux concours scolaires de fabrication de maquettes, remportant un
+                            prix pour la reproduction d'un modèle réduit du monument des Héros Nationaux.
+                            Développement d’un intérêt marqué pour les mathématiques et les sciences physiques, qui ont
+                            posé les bases de mon orientation en génie civil.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="cursus_card">
+                    <h2 class="cursus_company">COLLÈGE & LYCÉE</h2>
+
+                    <div class="cursus_data">
+                        <h3 class="cursus_profession">Lycée Technique de Ouagadougou</h3>
+                        <span class="cursus_date">2014-2021</span>
+                        <p class="cursus_description">
+                            Obtention du BEPC en 2018.
+                            Obtention du Baccalauréat technique F4 (Génie Civil) en 2021 avec mention Très Bien.
+                            Participation active au club de construction et au club de robotique, perfectionnant mes
+                            compétences en dessin technique et modélisation 3D.
+                            Réalisation d'un projet d'optimisation des structures en béton armé adaptées aux conditions
+                            climatiques sahéliennes, présenté lors du Salon National des Jeunes Ingénieurs.
+                            Développement d'un fort intérêt pour l'architecture durable et l'utilisation des matériaux
+                            écologiques dans la construction.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="cursus_card">
+                    <h2 class="cursus_company">SUPÉRIEUR</h2>
+
+                    <div class="cursus_data">
+                        <h3 class="cursus_profession">Université Nazi Boni - Institut de Génie Civil</h3>
+                        <span class="cursus_date">2021-Présent</span>
+                        <p class="cursus_description">
+                            Poursuite d'études en cycle d’ingénieur, spécialisation en structures et matériaux
+                            innovants.
+                            Stage de six mois chez Burkina Bâtiments, où j’ai contribué à la conception d’un immeuble
+                            bioclimatique à Ouagadougou.
+                            Réalisation de projets académiques majeurs, dont la modélisation parasismique d'un pont et
+                            la conception de logements modulaires en matériaux locaux (briques de terre comprimée, bois,
+                            et latérite).
+                            Obtention de certifications en BIM (Revit, AutoCAD Civil 3D) et en Génie Civil appliqué aux
+                            climats tropicaux.
+                            Membre actif de l'**Association des Étudiants en Génie Civil du Burkina Faso (AEGCBF)**,
+                            organisant des conférences sur l'innovation dans le bâtiment.
+                        </p>
+                    </div>
+                </article>
+            </div>
+
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact section" id="contact">
+            <h2 class="section_title">CONTACTEZ MOI</h2>
+
+            <div class="contact_container container grid">
+                <form action="" class="contact_form grid" id="contact-form">
+                    <div class="contact_group grid">
+                        <input type="text" name="nom_utilisateur" placeholder="Nom" required class="contact_input">
+                        <input type="text" name="prenom_utilisateur" placeholder="Prenom" required
+                            class="contact_input">
+                        <input type="email" name="email_utilisateur" placeholder="Email" required class="contact_input">
+                    </div>
+
+                    <textarea name="message_utilisateur" placeholder="Message"
+                        class="contact_input contact_area"></textarea>
+
+                    <button type="submit" class="button contact_button">Envoyer</button>
+
+                    <p class="contact_message" id="contact-message"></p>
+                </form>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer_container container grid">
+            <div class="footer_content grid">
+                <a href="#" class="footer_logo">Students-Blog</a>
+
+                <ul class="footer_links">
+                    <li>
+                        <a href="#home" class="footer_link">Accueil</a>
+                    </li>
+
+                    <li>
+                        <a href="#projects" class="footer_link">Projets</a>
+                    </li>
+
+                    <li>
+                        <a href="#services" class="footer_link">Services</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="footer_social">
+                <a href="https://www.facebook.com/" target="_blank" class="footer_social-link">
+                    <i class="ri-facebook-circle-line"></i>
+                </a>
+
+                <a href="https://www.instagram.com/" target="_blank" class="footer_social-link">
+                    <i class="ri-instagram-line"></i>
+                </a>
+
+                <a href="https://www.twitter.com/" target="_blank" class="footer_social-link">
+                    <i class="ri-twitter-x-line"></i>
+                </a>
+            </div>
+        </div>
+
+        <span class="footer_copy">
+            &#169; Tous droits réservés par Yawothi
+        </span>
+    </footer>
+
+    <!-- SCROLL UP -->
+    <a href="#" class="scrollup" id="scroll-up">
+        <i class="ri-arrow-up-line"></i>
+    </a>
+
+
+    <!-- SCROLLREVEAL -->
+    <script src="../assets/js/scrollreveal.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <!-- EMAIL JS -->
+    <script src="../assets/js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- FAVICON -->
+    <link rel="shortcut icon" href="">
+
+    <!-- REMIXICONS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+
+    <title>Etudiant 2</title>
+</head>
+
+<body>
+    <!-- NAV -->
+
+    <nav class="nav">
+        <ul class="nav_list">
+            <li>
+                <a href="#home" title="Home" class="nav_link active-link">
+                    <i class="ri-home-2-line"></i>
+                </a>
+            </li>
+
+            <li>
+                <a href="#projects" title="Projects" class="nav_link">
+                    <i class="ri-folder-line"></i>
+                </a>
+            </li>
+
+            <li>
+                <a href="#services" title="Services" class="nav_link">
+                    <i class="ri-file-edit-line"></i>
+                </a>
+            </li>
+
+            <li>
+                <a href="#cursus" title="Cursus" class="nav_link">
+                    <i class="ri-honour-line"></i>
+                </a>
+            </li>
+
+            <li>
+                <a href="#contact" title="Contact" class="nav_link">
+                    <i class="ri-send-plane-line"></i>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- CHANGEUR DE THÈME -->
+    <div class="theme-switcher">
+        <div class="sombre-clair item">
+            <i class="fas fa-moon"></i>
+        </div>
+
+        <div class="couleur-icon item">
+            <i class="ri-palette-line"></i>
+            <div class="color-box">
+                <h3>Changeur de Couleur</h3>
+                <div class="changeur-couleurs">
+                    <button class="btn bleu" data-hue="220" data-color="#4070f4" data-secondary="#0b3cc1"></button>
+                    <button class="btn orange" data-hue="30" data-color="#f79f1f" data-secondary="#dd8808"></button>
+                    <button class="btn violet active" data-hue="265" data-color="#8e44ad"
+                        data-secondary="#783993"></button>
+                    <button class="btn vert" data-hue="150" data-color="#3a9943" data-secondary="#2a6f31"></button>
+                </div>
+            </div>
+        </div>
+
+        <a href="../index.html" class="accueil item">
+            <i class="ri-home-2-line"></i>
+        </a>
+    </div>
+
+
+    <!-- MAIN -->
+    <main class="main">
+        <!-- HOME -->
+        <section class="home section" id="home">
+            <div class="home_container container grid">
+                <!-- PROFIL -->
+                <div class="profil">
+                    <img src="../assets/images/etd2/img1.png" alt="image" class="profil_img">
+
+                    <div class="profil_data">
+                        <h1 class="profil_name">OUOBA <br> Paul</h1>
+
+                        <div class="profil_buttons">
+                            <a href="#projects" class="button">Projets</a>
+                            <a href="#services" class="button button_black">Services</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- INFO -->
+                <div class="info">
+                    <div class="info_data">
+                        <div class="info_circle"></div>
+                        <h1 class="info_name">OUOBA Paul</h1>
+                    </div>
+
+                    <div class="info_image">
+                        <img src="../assets/images/etd2/img2.png" alt="image" class="info_img">
+                    </div>
+
+                    <p class="info_description">
+                        Passionné par l'art culinaire et les innovations gastronomiques.
+                        Toujours à la recherche de nouvelles saveurs et techniques pour créer des expériences gustatives
+                        mémorables dans un monde où la cuisine devient une forme d'expression artistique et culturelle.
+                    </p>
+
+                    <a href="../assets/CV/CV.pdf" download target="_blank" class="button button_black">MON CV</a>
+                </div>
+
+                <!-- ABOUT -->
+                <div class="about">
+                    <h3 class="about_name">
+                        OUOBA Paul - <b>Étudiant en Art Culinaire</b>
+                    </h3>
+
+                    <p class="about_description">
+                        Étudiant en arts culinaires spécialisé en cuisine fusion et gastronomie moléculaire, je crée des
+                        expériences culinaires innovantes qui associent tradition et modernité.
+                    </p>
+
+                    <div class="about_social">
+                        <a href="https://www.linkedin.com" target="_blank" class="about_link">
+                            <i class="ri-linkedin-box-line"></i>
+                        </a>
+
+                        <a href="https://www.github.com" target="_blank" class="about_link">
+                            <i class="ri-github-line"></i>
+                        </a>
+
+                        <a href="https://www.github.com" target="_blank" class="about_link">
+                            <i class="ri-facebook-line"></i>
+                        </a>
+                    </div>
+
+                    <div class="about_image">
+                        <img src="../assets/images/etd2/img2.png" alt="image" class="about_img">
+                    </div>
+
+                    <p class="about_note">
+                        Envoyez-moi un email.
+                    </p>
+
+                    <a href="#contact" class="button">Contactez moi</a>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="projects section" id="projects">
+            <h2 class="section_title">PROJETS RECENTS</h2>
+
+            <div class="projects_container container grid">
+                <article class="projects_card">
+                    <a href="#" target="_blank" class="projects_image">
+                        <img src="../assets/images/etd2/img3.png" alt="image" class="projects_img">
+                    </a>
+
+                    <div class="projects_data">
+                        <h3 class="projects_name">Menu Fusion Afro-Asiatique</h3>
+                        <p class="projects_description">
+                            Création d'un menu dégustation en 7 plats fusionnant les traditions culinaires africaines et
+                            asiatiques, mettant en valeur des techniques de fermentation ancestrales et des produits
+                            locaux, proposant une expérience gustative inédite saluée par les critiques gastronomiques.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="projects_card">
+                    <a href="#" target="_blank" class="projects_image">
+                        <img src="../assets/images/etd2/img4.png" alt="image" class="projects_img">
+                    </a>
+
+                    <div class="projects_data">
+                        <h3 class="projects_name">Pop-up Restaurant Éphémère</h3>
+                        <p class="projects_description">
+                            Conception et mise en œuvre d'un restaurant éphémère axé sur la cuisine zéro déchet,
+                            utilisant exclusivement des produits locaux et de saison, réduisant l'empreinte carbone de
+                            65% par rapport à un restaurant traditionnel tout en offrant une expérience gastronomique
+                            d'exception.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="projects_card">
+                    <a href="#" target="_blank" class="projects_image">
+                        <img src="../assets/images/etd2/img5.png" alt="image" class="projects_img">
+                    </a>
+
+                    <div class="projects_data">
+                        <h3 class="projects_name">Atelier Cuisine Thérapeutique</h3>
+                        <p class="projects_description">
+                            Élaboration d'un programme d'ateliers culinaires pour personnes en rééducation
+                            post-traumatique, combinant techniques de cuisine adaptées et principes de thérapie
+                            occupationnelle, améliorant la motricité fine de 82% des participants et leur bien-être
+                            psychologique.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- SERVICES -->
+        <section class="services section" id="services">
+            <h2 class="section_title">LES SERVICES QUE J'OFFRE</h2>
+
+            <div class="services_container container grid">
+                <article class="services_card">
+                    <div class="services_icon">
+                        <div class="services_circle"></div>
+                        <i class="ri-restaurant-line"></i>
+                    </div>
+
+                    <h3 class="services_name">Chef à Domicile</h3>
+                    <p class="services_description">
+                        Création d'expériences gastronomiques personnalisées chez vous.
+                        J'analyse vos préférences gustatives et les contraintes alimentaires pour concevoir des menus
+                        sur mesure,
+                        alliant techniques classiques et créativité contemporaine. Mes prestations incluent la sélection
+                        des ingrédients,
+                        la préparation, le service et l'explication des plats pour une immersion culinaire complète dans
+                        le confort de votre domicile.
+                    </p>
+                </article>
+
+                <article class="services_card">
+                    <div class="services_icon">
+                        <div class="services_circle"></div>
+                        <i class="ri-book-open-line"></i>
+                    </div>
+
+                    <h3 class="services_name">Ateliers Culinaires</h3>
+                    <p class="services_description">
+                        Animation d'ateliers de cuisine thématiques pour tous niveaux et tous âges.
+                        Je conçois des expériences d'apprentissage culinaire interactives et ludiques, adaptées à votre
+                        public cible.
+                        Mes ateliers sont structurés pour transmettre des techniques professionnelles de manière
+                        accessible,
+                        tout en cultivant la créativité et la confiance en cuisine des participants. Chaque session est
+                        documentée
+                        avec des fiches techniques détaillées à emporter.
+                    </p>
+                </article>
+
+                <article class="services_card">
+                    <div class="services_icon">
+                        <div class="services_circle"></div>
+                        <i class="ri-flask-line"></i>
+                    </div>
+
+                    <h3 class="services_name">Consultation Culinaire</h3>
+                    <p class="services_description">
+                        Expertise en développement de concepts culinaires et optimisation de menus.
+                        J'accompagne les restaurateurs et entrepreneurs dans la conception de cartes innovantes et
+                        rentables.
+                        Mon approche intègre l'analyse des tendances gastronomiques, l'optimisation des coûts, la mise
+                        en valeur
+                        des produits locaux et l'équilibre nutritionnel. Je propose également des solutions pour réduire
+                        le gaspillage
+                        alimentaire et améliorer l'efficacité opérationnelle des cuisines professionnelles.
+                    </p>
+                </article>
+            </div>
+
+        </section>
+
+        <!-- CURSUS -->
+        <section class="cursus section" id="cursus">
+            <h2 class="section_title">CURSUS</h2>
+
+            <div class="cursus_container container grid">
+                <article class="cursus_card">
+                    <h2 class="cursus_company">PRIMAIRE</h2>
+
+                    <div class="cursus_data">
+                        <h3 class="cursus_profession">École Primaire Publique De Karpala</h3>
+                        <span class="cursus_date">2008-2014</span>
+                        <p class="cursus_description">
+                            Premiers pas dans l’univers culinaire à travers des activités scolaires mettant en avant la
+                            découverte des produits locaux.
+                            Lauréat d’un concours de cuisine junior organisé lors de la Semaine du Goût, avec une
+                            recette revisitée du riz gras burkinabè.
+                            Participation au jardin scolaire où j’ai appris l’importance des produits frais et de
+                            l’agriculture durable.
+                            Développement d’un intérêt marqué pour la cuisine traditionnelle et l’art culinaire, me
+                            motivant à poursuivre dans cette voie.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="cursus_card">
+                    <h2 class="cursus_company">SECONDAIRE</h2>
+
+                    <div class="cursus_data">
+                        <h3 class="cursus_profession">Lycée Professionnel Hôtelier de Ouagadougou</h3>
+                        <span class="cursus_date">2014-2021</span>
+                        <p class="cursus_description">
+                            Obtention d’un Baccalauréat Professionnel en Hôtellerie et Restauration avec mention Bien.
+                            Participation active au club culinaire du lycée, où j’ai perfectionné mes techniques en
+                            cuisine et en pâtisserie.
+                            Projet de fin d’études : modernisation des plats traditionnels burkinabè en intégrant des
+                            techniques contemporaines, présenté lors du Salon National de la Gastronomie.
+                            Développement de compétences en gestion d’un restaurant, en service en salle et en accords
+                            mets-boissons.
+                            Stage dans un restaurant gastronomique de Ouagadougou, où j’ai acquis une expérience
+                            pratique sur la cuisine d’excellence.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="cursus_card">
+                    <h2 class="cursus_company">SUPERIEUR</h2>
+
+                    <div class="cursus_data">
+                        <h3 class="cursus_profession">Institut de Formation en Hôtellerie et Restauration (IFHR)</h3>
+                        <span class="cursus_date">2021-Présent</span>
+                        <p class="cursus_description">
+                            Spécialisation en gastronomie africaine et innovation culinaire avec une approche durable.
+                            Stage de six mois dans un hôtel de renom à Bobo-Dioulasso, où j’ai contribué à l’élaboration
+                            de menus mettant en avant les produits du terroir.
+                            Projets académiques : conception d’un concept de restauration mobile basé sur la cuisine de
+                            rue burkinabè et développement d’une gamme de produits agroalimentaires locaux transformés.
+                            Participation au concours des jeunes chefs d’Afrique de l’Ouest, où j’ai remporté le prix de
+                            la meilleure réinterprétation d’un plat traditionnel.
+                            Obtention de certifications en hygiène et sécurité alimentaire (HACCP) et en gestion
+                            d’établissement de restauration.
+                        </p>
+                    </div>
+                </article>
+            </div>
+
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact section" id="contact">
+            <h2 class="section_title">CONTACTEZ MOI</h2>
+
+            <div class="contact_container container grid">
+                <form action="" class="contact_form grid" id="contact-form">
+                    <div class="contact_group grid">
+                        <input type="text" name="nom_utilisateur" placeholder="Nom" required class="contact_input">
+                        <input type="text" name="prenom_utilisateur" placeholder="Prenom" required
+                            class="contact_input">
+                        <input type="email" name="email_utilisateur" placeholder="Email" required class="contact_input">
+                    </div>
+
+                    <textarea name="message_utilisateur" placeholder="Message"
+                        class="contact_input contact_area"></textarea>
+
+                    <button type="submit" class="button contact_button">Envoyer</button>
+
+                    <p class="contact_message" id="contact-message"></p>
+                </form>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer_container container grid">
+            <div class="footer_content grid">
+                <a href="#" class="footer_logo">Students-Blog</a>
+
+                <ul class="footer_links">
+                    <li>
+                        <a href="#home" class="footer_link">Accueil</a>
+                    </li>
+
+                    <li>
+                        <a href="#projects" class="footer_link">Projets</a>
+                    </li>
+
+                    <li>
+                        <a href="#services" class="footer_link">Services</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="footer_social">
+                <a href="https://www.facebook.com/" target="_blank" class="footer_social-link">
+                    <i class="ri-facebook-circle-line"></i>
+                </a>
+
+                <a href="https://www.instagram.com/" target="_blank" class="footer_social-link">
+                    <i class="ri-instagram-line"></i>
+                </a>
+
+                <a href="https://www.twitter.com/" target="_blank" class="footer_social-link">
+                    <i class="ri-twitter-x-line"></i>
+                </a>
+            </div>
+        </div>
+
+        <span class="footer_copy">
+            &#169; Tous droits réservés par Yawothi
+        </span>
+    </footer>
+
+    <!-- SCROLL UP -->
+    <a href="#" class="scrollup" id="scroll-up">
+        <i class="ri-arrow-up-line"></i>
+    </a>
+
+
+    <!-- SCROLLREVEAL -->
+    <script src="../assets/js/scrollreveal.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <!-- EMAIL JS -->
+    <script src="../assets/js/script.js"></script>
+</body>
+
+</html>

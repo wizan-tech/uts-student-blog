@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Blog-Etudiants</title>
+    <!-- REMIXICONS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+    <!-- SWIPER CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/9.4.1/swiper-bundle.min.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+    <nav>
+        <div class="navbar">
+            <div class="logo"><a href="#"><i class="ri-graduation-cap-line"></i>
+                   university thomas sankara  Students-Blog </a></div>
+            <div class="apparence">
+                <div class="sombre-clair">
+                    <i class="fas fa-moon"></i>
+                </div>
+                <div class="couleur-icon">
+                    <div class="icons">
+                        <i class="ri-palette-line"></i>
+                        <i class="fas fa-sort-down arrow"></i>
+                    </div>
+                    <div class="color-box">
+                        <h3>Changeur de Couleur</h3>
+                        <div class="changeur-couleurs">
+                            <button class="btn bleu" data-color="hsl(220, 80%, 49%)" data-secondary="hsl(220, 76%, 38%)"
+                                data-bg="hsl(220, 35%, 95%)"></button>
+                            <button class="btn orange" data-color="hsl(36, 93%, 55%)" data-secondary="hsl(36, 85%, 45%)"
+                                data-bg="hsl(36, 35%, 95%)"></button>
+                            <button class="btn violet active" data-color="hsl(282, 44%, 47%)"
+                                data-secondary="hsl(282, 40%, 37%)" data-bg="hsl(282, 35%, 95%)"></button>
+                            <button class="btn vert" data-color="hsl(124, 45%, 41%)" data-secondary="hsl(124, 41%, 31%)"
+                                data-bg="hsl(124, 35%, 95%)"></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Message de bienvenue -->
+    <div class="welcome-section">
+        <div class="particles-bg" id="particles"></div>
+        <div class="welcome-container">
+            <h1>Bienvenue sur Students-Blog</h1>
+            <p>Découvrez le parcours inspirant de nos étudiants dans divers domaines d'études.
+                Chaque profil révèle une passion unique et un engagement exemplaire.
+                Naviguez à travers notre galerie pour en savoir plus sur leurs projets et aspirations.</p>
+            <a href="#student-gallery" class="welcome-button">Découvrir nos étudiants</a>
+        </div>
+    </div>
+
+    <h2 id="student-gallery" class="gallery-heading">Nos Étudiants Remarquables</h2>
+    <div id="student-gallery" class="slide-container swiper">
+        <div class="slide-content">
+            <div class="card-wrapper swiper-wrapper">
+                <div class="card swiper-slide">
+                    <div class="image-content">
+                        <span class="overlay"></span>
+                        <div class="card-image">
+                            <img src="assets/images/etd1/img0.png" alt="Etudiant1" class="card-img">
+                        </div>
+                    </div>
+
+                    <div class="card-content">
+                        <h2 class="name">ZONGO Mouna</h2>
+                        <p class="description">Étudiante passionnée en <strong>génie logiciel</strong>, Mouna se
+                            distingue par une rigueur analytique exemplaire et une créativité remarquable dans la
+                            résolution de problèmes complexes. Elle possède une solide maîtrise de plusieurs langages de
+                            programmation et nourrit un vif intérêt pour le développement d'applications innovantes et
+                            performantes..</p>
+                        <button class="button" onclick="window.location.href='etudiants/etudiant1.html'">Voir
+                            Plus</button>
+                    </div>
+                </div>
+
+                <div class="card swiper-slide">
+                    <div class="image-content">
+                        <span class="overlay"></span>
+                        <div class="card-image">
+                            <img src="assets/images/etd2/img0.png" alt="Etudiant2" class="card-img">
+                        </div>
+                    </div>
+
+                    <div class="card-content">
+                        <h2 class="name">OUOBA Paul</h2>
+                        <p class="description">Explorateur de saveurs et futur chef en <strong>Art Culinaire</strong>,
+                            Paul transforme les ingrédients ordinaires en expériences gustatives mémorables. Son
+                            approche audacieuse de la cuisine et sa maîtrise des techniques traditionnelles font de lui
+                            un talent prometteur dans le monde gastronomique.</p>
+                        <button class="button" onclick="window.location.href='etudiants/etudiant2.html'">Voir
+                            Plus</button>
+                    </div>
+                </div>
+
+                <div class="card swiper-slide">
+                    <div class="image-content">
+                        <span class="overlay"></span>
+                        <div class="card-image">
+                            <img src="assets/images/etd3/img0.png" Etudiant3 class="card-img">
+                        </div>
+                    </div>
+
+                    <div class="card-content">
+                        <h2 class="name">TRAORE Hamdia</h2>
+                        <p class="description">Rigoureuse et analytique, Hamdia se forge un parcours remarquable en
+                            <strong>Pharmacie</strong>. Sa fascination pour les sciences médicales et son engagement
+                            envers le bien-être des patients guident ses recherches et sa pratique dans ce domaine
+                            exigeant de la santé. Elle se passionne particulièrement pour l'innovation thérapeutique.
+                        </p>
+                        <button class="button" onclick="window.location.href='etudiants/etudiant3.html'">Voir
+                            Plus</button>
+                    </div>
+                </div>
+
+                <!-- Ajout de quelques cartes supplémentaires pour mieux tester le slider -->
+                <div class="card swiper-slide">
+                    <div class="image-content">
+                        <span class="overlay"></span>
+                        <div class="card-image">
+                            <img src="assets/images/etd4/img0.png" alt="Etudiant4" class="card-img">
+                        </div>
+                    </div>
+
+                    <div class="card-content">
+                        <h2 class="name">KABORE Wilfried</h2>
+                        <p class="description">Visionnaire et méthodique, Wilfried construit son avenir en <strong>Génie
+                                Civil</strong>. Passionné par les structures durables et l'urbanisme innovant, il
+                            combine compétences techniques et conscience environnementale pour concevoir les
+                            infrastructures de demain qui transformeront nos espaces de vie.</p>
+                        <button class="button" onclick="window.location.href='etudiants/etudiant4.html'">Voir
+                            Plus</button>
+                    </div>
+                </div>
+
+                <div class="card swiper-slide">
+                    <div class="image-content">
+                        <span class="overlay"></span>
+                        <div class="card-image">
+                            <img src="assets/images/etd5/img0.png" alt="Etudiant5" class="card-img">
+                        </div>
+                    </div>
+
+                    <div class="card-content">
+                        <h2 class="name">TOURE Alexia</h2>
+                        <p class="description">Au carrefour de la science et de la nature, Alexia révolutionne
+                            l'agriculture durable à travers ses études en <strong>Agronomie</strong>. Sa quête de
+                            solutions écologiques pour nourrir les populations tout en préservant les ressources
+                            naturelles illustre son engagement pour un avenir alimentaire plus responsable.</p>
+                        <button class="button" onclick="window.location.href='etudiants/etudiant5.html'">Voir
+                            Plus</button>
+                    </div>
+                </div>
+
+                <div class="card swiper-slide">
+                    <div class="image-content">
+                        <span class="overlay"></span>
+                        <div class="card-image">
+                            <img src="assets/images/etd6/img0.png" alt="Etudiant5" class="card-img">
+                        </div>
+                    </div>
+
+                    <div class="card-content">
+                        <h2 class="name">TOE Antoine</h2>
+                        <p class="description">À l'avant-garde des technologies connectées, Antoine maîtrise les défis
+                            complexes des <strong>Télécommunications</strong>. Son expertise dans la transmission de
+                            données et les réseaux émergents fait de lui un pionnier dans ce domaine en constante
+                            évolution où convergent innovation et accessibilité numérique.</p>
+                        <button class="button" onclick="window.location.href='etudiants/etudiant6.html'">Voir
+                            Plus</button>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer_container container grid">
+            <div class="footer_content grid">
+                <a href="#" class="footer_logo"><i class="ri-graduation-cap-line"></i>
+                    Students-Blog</a>
+
+                <ul class="footer_links">
+                    <li>
+                        <a href="#" class="footer_link">Accueil</a>
+                    </li>
+
+                    <li>
+                        <a href="#student-gallery" class="footer_link">Nos Etudiants</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="footer_social">
+                <a href="https://www.facebook.com/" target="_blank" class="footer_social-link">
+                    <i class="ri-facebook-circle-line"></i>
+                </a>
+
+                <a href="https://www.instagram.com/" target="_blank" class="footer_social-link">
+                    <i class="ri-instagram-line"></i>
+                </a>
+
+                <a href="https://www.twitter.com/" target="_blank" class="footer_social-link">
+                    <i class="ri-twitter-x-line"></i>
+                </a>
+            </div>
+        </div>
+
+        <span class="footer_copy">
+            &#169; Tous droits réservés par wizan-tech
+        </span>
+    </footer>
+
+    <!-- SWIPER JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/9.4.1/swiper-bundle.min.js"></script>
+    <!-- SCRIPT JS -->
+    <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
